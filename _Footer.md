@@ -1,0 +1,1 @@
+EmmanuelAdobe ©2022.
